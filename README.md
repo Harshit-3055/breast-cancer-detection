@@ -1,3 +1,5 @@
+<img src="docs/banner.svg" alt="Breast cancer detection. Six model families on ultrasound, tissue, mammograms and lab data." width="100%">
+
 # Breast Cancer Detection — Deep Learning & Classical ML Benchmark
 
 End-to-end Google Colab notebooks for breast cancer detection across **three imaging
@@ -7,8 +9,9 @@ pipeline: dataset download → preprocessing → leakage-safe splitting → trai
 evaluation → saving the model, metrics, predictions and plots to Google Drive.
 Together they form the experimental section of a comparative study.
 
-> The skin cancer notebooks in the sibling `skin_cancer_detection/` folder belong
-> to a **separate** project and are not part of this study.
+> Two results are still pending: DenseNet-121 on IDC and Swin-Tiny on CBIS-DDSM.
+> The other numbers are in [Results](#results). The notebooks are saved without
+> their outputs, so run them to see the plots.
 
 ---
 
